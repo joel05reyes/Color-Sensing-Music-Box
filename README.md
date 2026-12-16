@@ -109,7 +109,7 @@ GitHub Actions compila el firmware en cada cambio.
 
 ## Autores
 
-Joel Eduardo Reyes Barrios · Elvis Salazar Méndez · Jesús Adrián Pérez Acuña. Universidad Distrital Francisco José de Caldas, Bogotá.
+[Joel Eduardo Reyes Barrios](https://github.com/joel05reyes) · [Elvis Salazar Méndez](https://github.com/elvico3) · Jesús Adrián Pérez Acuña. Universidad Distrital Francisco José de Caldas, Bogotá.
 
 ## Licencia y atribución
 
