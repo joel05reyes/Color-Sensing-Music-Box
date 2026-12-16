@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Si usas este trabajo, por favor cítalo y menciona a sus autores."
+title: "Color Sensing Music Box: caja musical con sensor de color"
+type: software
+authors:
+  - family-names: Reyes Barrios
+    given-names: Joel Eduardo
+  - family-names: Salazar Méndez
+    given-names: Elvis
+  - family-names: Pérez Acuña
+    given-names: Jesús Adrián
+repository-code: "https://github.com/joel05reyes/Color-Sensing-Music-Box"
+license: MIT

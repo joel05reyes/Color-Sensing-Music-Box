@@ -1,0 +1,13 @@
+Referencia,Valor,Parte,Cantidad
+ESP32,ESP32 DevKit V1 (30 pines),ESP32-DEVKIT-V1,1
+"Superiorsensor, inferiorsensor",Conectores del módulo TCS3200,Header 5,2
+"C1, C2, C3",100 nF,RDER72E104K2K1H03B,3
+"R1, R2, R4, R5, R7",10 kΩ,RLR07C1002FSB14,5
+R3,4.7 Ω,OX47GKE,1
+R6,13 Ω,TFCR0805-8W-E-13R0DT-1K,1
+2N2222,Transistor NPN en conector,Header 3,1
+"M, Q1",Darlington NPN,TIP122G,2
+Q3,MOSFET canal N,IRFP250NPBF,1
+"J1, flyback",Borneras,KF301-2P,2
+Pos,Selector de salida,Header 3,1
+"Bocina, Cambio",Bocina y botón de modo,Header 2,2

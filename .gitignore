@@ -1,0 +1,13 @@
+# Altium
+History/
+__Previews/
+Project Logs for */
+Project Outputs for */
+*.PrjPcbStructure
+
+# SolidWorks
+~$*
+
+# Arduino y editor
+build/
+.vscode/

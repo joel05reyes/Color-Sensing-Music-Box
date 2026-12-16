@@ -1,0 +1,26 @@
+name: Firmware
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  compilar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compilar para ESP32 DevKit V1
+        uses: arduino/compile-sketches@v1
+        with:
+          fqbn: esp32:esp32:esp32doit-devkit-v1
+          platforms: |
+            - name: esp32:esp32
+              source-url: https://espressif.github.io/arduino-esp32/package_esp32_index.json
+              version: 3.2.0
+          sketch-paths: |
+            - firmware

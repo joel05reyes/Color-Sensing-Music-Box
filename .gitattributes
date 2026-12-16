@@ -1,0 +1,12 @@
+* text=auto
+*.png binary
+*.pdf binary
+*.SchDoc binary
+*.PcbDoc binary
+*.PCBDwf binary
+*.PrjPcb -text
+*.SLDPRT binary
+*.SLDASM binary
+*.step -text
+*.DXF -text
+hardware/gerbers/* -text
